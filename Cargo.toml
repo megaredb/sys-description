@@ -1,0 +1,8 @@
+[package]
+name = "akkm2pz"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+raw-cpuid = "11.6.0"
+sysinfo = "0.37.2"
